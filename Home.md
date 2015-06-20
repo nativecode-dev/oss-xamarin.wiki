@@ -18,7 +18,7 @@ Some parts of the project might not live forever. The goal is to provide Materia
 2. Install the [AppCompat](https://www.nuget.org/packages/NativeCode.Mobile.AppCompat/) package.
 3. Replace the MainActivity base class with AppCompatFormsApplicationActivity.
 4. Setup your styles.xml or themes.xml file appropriately. You can now use `Theme.AppCompat` themes.
-5. Optionally install the [AppCompat Renderers](https://www.nuget.org/packages/NativeCode.Mobile.AppCompat.Renderers/) package.
+5. Optionally install the [AppCompat Renderers](https://www.nuget.org/packages/NativeCode.Mobile.AppCompat.Renderers/) package. Don't forget to call `FormsAppCompat.EnableAll` in order to enable renderers.
 
 ### Additional Utilities and Types
 - Font and Typeface caching via [Xamarin Forms Labs](https://github.com/XLabs/Xamarin-Forms-Labs).
