@@ -9,6 +9,8 @@ The goal of the project is to bring native [Material Design](https://www.google.
 
 Some parts of the project might not live forever. The goal is to provide Material Design themes now until Xamarin provides this by default. Hence, the we want the smallest footprint possible so that when Xamarin does implement Material Design themselves, it should be as simple as removing the derived activity and setup code.
 
+For an explanation of how AppCompatDelegate is integrated with Xamarin.Forms, please see this [blog post](https://www.secretlifeof.net/development/use-appcompat-v7-with-xamarin-forms).
+
 ## Future Goals
 - Implement those controls that aren't cross-platform to have iOS/WindowsPhone renderers. Nice to have, not a project goal.
 
