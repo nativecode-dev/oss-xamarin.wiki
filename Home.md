@@ -6,6 +6,7 @@ The goal of the project is to bring native [Material Design](https://www.google.
 - Everything should be a drop-in replacement with a minimal amount of code setup as possible. If additional configuration is needed, it should be debated before implementing it.
 - We want to re-use existing Xamarin.Forms infrastructure where possible. In other words, a Button should still be a normal Xamarin.Forms Button in XAML, but rendered with an AppCompatButton behind the scenes. Note that behaviors should not change. A MasterDetailPage should still act the same even with the new look and feel.
 - We want to enable new Material Design widgets that might not be truly cross-platform. Developers that use the framework should be aware of which controls are not compatible across platforms as there is no equivalent idiom.
+- If there's a choice between breaking the cross-platform nature of Xamarin.Forms versus Material Design guidelines, always err on the side of cross-platform.
 
 Some parts of the project might not live forever. The goal is to provide Material Design themes now until Xamarin provides this by default. Hence, the we want the smallest footprint possible so that when Xamarin does implement Material Design themselves, it should be as simple as removing the derived activity and setup code.
 
